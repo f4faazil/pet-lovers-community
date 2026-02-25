@@ -1,0 +1,9 @@
+*
+!.gitignore
+!.htaccess
+!profiles/
+!profiles/.htaccess
+!profiles/.gitkeep
+!pets/
+!pets/.htaccess
+!pets/.gitkeep
